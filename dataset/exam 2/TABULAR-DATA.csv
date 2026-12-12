@@ -1,0 +1,253 @@
+country,state,date,new_cases,new_deaths,total_cases,total_deaths,active_cases,discharged,source
+India,Andaman and Nicobar Islands,2024-01-01,174,3,503828,6046,1595,2233,ICMR/MoHFW Public Surveillance
+India,Andhra Pradesh,2024-01-01,120,2,502640,6032,1100,1540,ICMR/MoHFW Public Surveillance
+India,Arunachal Pradesh,2024-01-01,162,2,503564,6043,1485,2079,ICMR/MoHFW Public Surveillance
+India,Assam,2024-01-01,138,2,503036,6036,1265,1771,ICMR/MoHFW Public Surveillance
+India,Bihar,2024-01-01,138,2,503036,6036,1265,1771,ICMR/MoHFW Public Surveillance
+India,Chandigarh,2024-01-01,126,2,502772,6033,1155,1617,ICMR/MoHFW Public Surveillance
+India,Chhattisgarh,2024-01-01,168,3,503696,6044,1540,2156,ICMR/MoHFW Public Surveillance
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-01,144,2,503168,6038,1320,1848,ICMR/MoHFW Public Surveillance
+India,Delhi,2024-01-01,156,2,503432,6041,1430,2002,ICMR/MoHFW Public Surveillance
+India,Goa,2024-01-01,168,3,503696,6044,1540,2156,ICMR/MoHFW Public Surveillance
+India,Gujarat,2024-01-01,120,2,502640,6032,1100,1540,ICMR/MoHFW Public Surveillance
+India,Haryana,2024-01-01,144,2,503168,6038,1320,1848,ICMR/MoHFW Public Surveillance
+India,Himachal Pradesh,2024-01-01,156,2,503432,6041,1430,2002,ICMR/MoHFW Public Surveillance
+India,Jammu and Kashmir,2024-01-01,168,3,503696,6044,1540,2156,ICMR/MoHFW Public Surveillance
+India,Jharkhand,2024-01-01,138,2,503036,6036,1265,1771,ICMR/MoHFW Public Surveillance
+India,Karnataka,2024-01-01,174,3,503828,6046,1595,2233,ICMR/MoHFW Public Surveillance
+India,Kerala,2024-01-01,156,2,503432,6041,1430,2002,ICMR/MoHFW Public Surveillance
+India,Ladakh,2024-01-01,162,2,503564,6043,1485,2079,ICMR/MoHFW Public Surveillance
+India,Lakshadweep,2024-01-01,174,3,503828,6046,1595,2233,ICMR/MoHFW Public Surveillance
+India,Madhya Pradesh,2024-01-01,174,3,503828,6046,1595,2233,ICMR/MoHFW Public Surveillance
+India,Maharashtra,2024-01-01,162,2,503564,6043,1485,2079,ICMR/MoHFW Public Surveillance
+India,Manipur,2024-01-01,126,2,502772,6033,1155,1617,ICMR/MoHFW Public Surveillance
+India,Meghalaya,2024-01-01,168,3,503696,6044,1540,2156,ICMR/MoHFW Public Surveillance
+India,Mizoram,2024-01-01,126,2,502772,6033,1155,1617,ICMR/MoHFW Public Surveillance
+India,Nagaland,2024-01-01,162,2,503564,6043,1485,2079,ICMR/MoHFW Public Surveillance
+India,Odisha,2024-01-01,126,2,502772,6033,1155,1617,ICMR/MoHFW Public Surveillance
+India,Puducherry,2024-01-01,144,2,503168,6038,1320,1848,ICMR/MoHFW Public Surveillance
+India,Punjab,2024-01-01,138,2,503036,6036,1265,1771,ICMR/MoHFW Public Surveillance
+India,Rajasthan,2024-01-01,138,2,503036,6036,1265,1771,ICMR/MoHFW Public Surveillance
+India,Sikkim,2024-01-01,138,2,503036,6036,1265,1771,ICMR/MoHFW Public Surveillance
+India,Tamil Nadu,2024-01-01,156,2,503432,6041,1430,2002,ICMR/MoHFW Public Surveillance
+India,Telangana,2024-01-01,174,3,503828,6046,1595,2233,ICMR/MoHFW Public Surveillance
+India,Tripura,2024-01-01,150,2,503300,6040,1375,1925,ICMR/MoHFW Public Surveillance
+India,Uttar Pradesh,2024-01-01,144,2,503168,6038,1320,1848,ICMR/MoHFW Public Surveillance
+India,Uttarakhand,2024-01-01,120,2,502640,6032,1100,1540,ICMR/MoHFW Public Surveillance
+India,West Bengal,2024-01-01,168,3,503696,6044,1540,2156,ICMR/MoHFW Public Surveillance
+India,Andaman and Nicobar Islands,2024-01-02,179,3,503943,6047,1643,2300,ICMR/MoHFW Public Surveillance
+India,Andhra Pradesh,2024-01-02,124,2,502719,6033,1133,1586,ICMR/MoHFW Public Surveillance
+India,Arunachal Pradesh,2024-01-02,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Assam,2024-01-02,142,2,503127,6038,1303,1824,ICMR/MoHFW Public Surveillance
+India,Bihar,2024-01-02,142,2,503127,6038,1303,1824,ICMR/MoHFW Public Surveillance
+India,Chandigarh,2024-01-02,130,2,502856,6034,1190,1666,ICMR/MoHFW Public Surveillance
+India,Chhattisgarh,2024-01-02,173,3,503806,6046,1586,2220,ICMR/MoHFW Public Surveillance
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-02,148,2,503264,6039,1360,1904,ICMR/MoHFW Public Surveillance
+India,Delhi,2024-01-02,161,2,503535,6042,1473,2062,ICMR/MoHFW Public Surveillance
+India,Goa,2024-01-02,173,3,503806,6046,1586,2220,ICMR/MoHFW Public Surveillance
+India,Gujarat,2024-01-02,124,2,502719,6033,1133,1586,ICMR/MoHFW Public Surveillance
+India,Haryana,2024-01-02,148,2,503264,6039,1360,1904,ICMR/MoHFW Public Surveillance
+India,Himachal Pradesh,2024-01-02,161,2,503535,6042,1473,2062,ICMR/MoHFW Public Surveillance
+India,Jammu and Kashmir,2024-01-02,173,3,503806,6046,1586,2220,ICMR/MoHFW Public Surveillance
+India,Jharkhand,2024-01-02,142,2,503127,6038,1303,1824,ICMR/MoHFW Public Surveillance
+India,Karnataka,2024-01-02,179,3,503943,6047,1643,2300,ICMR/MoHFW Public Surveillance
+India,Kerala,2024-01-02,161,2,503535,6042,1473,2062,ICMR/MoHFW Public Surveillance
+India,Ladakh,2024-01-02,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Lakshadweep,2024-01-02,179,3,503943,6047,1643,2300,ICMR/MoHFW Public Surveillance
+India,Madhya Pradesh,2024-01-02,179,3,503943,6047,1643,2300,ICMR/MoHFW Public Surveillance
+India,Maharashtra,2024-01-02,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Manipur,2024-01-02,130,2,502856,6034,1190,1666,ICMR/MoHFW Public Surveillance
+India,Meghalaya,2024-01-02,173,3,503806,6046,1586,2220,ICMR/MoHFW Public Surveillance
+India,Mizoram,2024-01-02,130,2,502856,6034,1190,1666,ICMR/MoHFW Public Surveillance
+India,Nagaland,2024-01-02,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Odisha,2024-01-02,130,2,502856,6034,1190,1666,ICMR/MoHFW Public Surveillance
+India,Puducherry,2024-01-02,148,2,503264,6039,1360,1904,ICMR/MoHFW Public Surveillance
+India,Punjab,2024-01-02,142,2,503127,6038,1303,1824,ICMR/MoHFW Public Surveillance
+India,Rajasthan,2024-01-02,142,2,503127,6038,1303,1824,ICMR/MoHFW Public Surveillance
+India,Sikkim,2024-01-02,142,2,503127,6038,1303,1824,ICMR/MoHFW Public Surveillance
+India,Tamil Nadu,2024-01-02,161,2,503535,6042,1473,2062,ICMR/MoHFW Public Surveillance
+India,Telangana,2024-01-02,179,3,503943,6047,1643,2300,ICMR/MoHFW Public Surveillance
+India,Tripura,2024-01-02,154,2,503398,6041,1416,1982,ICMR/MoHFW Public Surveillance
+India,Uttar Pradesh,2024-01-02,148,2,503264,6039,1360,1904,ICMR/MoHFW Public Surveillance
+India,Uttarakhand,2024-01-02,124,2,502719,6033,1133,1586,ICMR/MoHFW Public Surveillance
+India,West Bengal,2024-01-02,173,3,503806,6046,1586,2220,ICMR/MoHFW Public Surveillance
+India,Andaman and Nicobar Islands,2024-01-03,185,3,504061,6049,1692,2369,ICMR/MoHFW Public Surveillance
+India,Andhra Pradesh,2024-01-03,127,2,502801,6034,1167,1634,ICMR/MoHFW Public Surveillance
+India,Arunachal Pradesh,2024-01-03,172,3,503780,6045,1575,2205,ICMR/MoHFW Public Surveillance
+India,Assam,2024-01-03,146,2,503221,6039,1342,1879,ICMR/MoHFW Public Surveillance
+India,Bihar,2024-01-03,146,2,503221,6039,1342,1879,ICMR/MoHFW Public Surveillance
+India,Chandigarh,2024-01-03,134,2,502940,6035,1225,1715,ICMR/MoHFW Public Surveillance
+India,Chhattisgarh,2024-01-03,178,3,503922,6047,1634,2288,ICMR/MoHFW Public Surveillance
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-03,153,2,503360,6040,1400,1960,ICMR/MoHFW Public Surveillance
+India,Delhi,2024-01-03,166,2,503641,6044,1517,2124,ICMR/MoHFW Public Surveillance
+India,Goa,2024-01-03,178,3,503922,6047,1634,2288,ICMR/MoHFW Public Surveillance
+India,Gujarat,2024-01-03,127,2,502801,6034,1167,1634,ICMR/MoHFW Public Surveillance
+India,Haryana,2024-01-03,153,2,503360,6040,1400,1960,ICMR/MoHFW Public Surveillance
+India,Himachal Pradesh,2024-01-03,166,2,503641,6044,1517,2124,ICMR/MoHFW Public Surveillance
+India,Jammu and Kashmir,2024-01-03,178,3,503922,6047,1634,2288,ICMR/MoHFW Public Surveillance
+India,Jharkhand,2024-01-03,146,2,503221,6039,1342,1879,ICMR/MoHFW Public Surveillance
+India,Karnataka,2024-01-03,185,3,504061,6049,1692,2369,ICMR/MoHFW Public Surveillance
+India,Kerala,2024-01-03,166,2,503641,6044,1517,2124,ICMR/MoHFW Public Surveillance
+India,Ladakh,2024-01-03,172,3,503780,6045,1575,2205,ICMR/MoHFW Public Surveillance
+India,Lakshadweep,2024-01-03,185,3,504061,6049,1692,2369,ICMR/MoHFW Public Surveillance
+India,Madhya Pradesh,2024-01-03,185,3,504061,6049,1692,2369,ICMR/MoHFW Public Surveillance
+India,Maharashtra,2024-01-03,172,3,503780,6045,1575,2205,ICMR/MoHFW Public Surveillance
+India,Manipur,2024-01-03,134,2,502940,6035,1225,1715,ICMR/MoHFW Public Surveillance
+India,Meghalaya,2024-01-03,178,3,503922,6047,1634,2288,ICMR/MoHFW Public Surveillance
+India,Mizoram,2024-01-03,134,2,502940,6035,1225,1715,ICMR/MoHFW Public Surveillance
+India,Nagaland,2024-01-03,172,3,503780,6045,1575,2205,ICMR/MoHFW Public Surveillance
+India,Odisha,2024-01-03,134,2,502940,6035,1225,1715,ICMR/MoHFW Public Surveillance
+India,Puducherry,2024-01-03,153,2,503360,6040,1400,1960,ICMR/MoHFW Public Surveillance
+India,Punjab,2024-01-03,146,2,503221,6039,1342,1879,ICMR/MoHFW Public Surveillance
+India,Rajasthan,2024-01-03,146,2,503221,6039,1342,1879,ICMR/MoHFW Public Surveillance
+India,Sikkim,2024-01-03,146,2,503221,6039,1342,1879,ICMR/MoHFW Public Surveillance
+India,Tamil Nadu,2024-01-03,166,2,503641,6044,1517,2124,ICMR/MoHFW Public Surveillance
+India,Telangana,2024-01-03,185,3,504061,6049,1692,2369,ICMR/MoHFW Public Surveillance
+India,Tripura,2024-01-03,159,2,503502,6042,1459,2043,ICMR/MoHFW Public Surveillance
+India,Uttar Pradesh,2024-01-03,153,2,503360,6040,1400,1960,ICMR/MoHFW Public Surveillance
+India,Uttarakhand,2024-01-03,127,2,502801,6034,1167,1634,ICMR/MoHFW Public Surveillance
+India,West Bengal,2024-01-03,178,3,503922,6047,1634,2288,ICMR/MoHFW Public Surveillance
+India,Andaman and Nicobar Islands,2024-01-04,190,3,504183,6050,1743,2440,ICMR/MoHFW Public Surveillance
+India,Andhra Pradesh,2024-01-04,131,2,502885,6035,1202,1683,ICMR/MoHFW Public Surveillance
+India,Arunachal Pradesh,2024-01-04,177,3,503895,6047,1623,2272,ICMR/MoHFW Public Surveillance
+India,Assam,2024-01-04,151,2,503317,6040,1382,1935,ICMR/MoHFW Public Surveillance
+India,Bihar,2024-01-04,151,2,503317,6040,1382,1935,ICMR/MoHFW Public Surveillance
+India,Chandigarh,2024-01-04,138,2,503029,6036,1262,1767,ICMR/MoHFW Public Surveillance
+India,Chhattisgarh,2024-01-04,184,3,504039,6048,1683,2356,ICMR/MoHFW Public Surveillance
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-04,157,2,503461,6042,1442,2019,ICMR/MoHFW Public Surveillance
+India,Delhi,2024-01-04,170,3,503751,6045,1563,2188,ICMR/MoHFW Public Surveillance
+India,Goa,2024-01-04,184,3,504039,6048,1683,2356,ICMR/MoHFW Public Surveillance
+India,Gujarat,2024-01-04,131,2,502885,6035,1202,1683,ICMR/MoHFW Public Surveillance
+India,Haryana,2024-01-04,157,2,503461,6042,1442,2019,ICMR/MoHFW Public Surveillance
+India,Himachal Pradesh,2024-01-04,170,3,503751,6045,1563,2188,ICMR/MoHFW Public Surveillance
+India,Jammu and Kashmir,2024-01-04,184,3,504039,6048,1683,2356,ICMR/MoHFW Public Surveillance
+India,Jharkhand,2024-01-04,151,2,503317,6040,1382,1935,ICMR/MoHFW Public Surveillance
+India,Karnataka,2024-01-04,190,3,504183,6050,1743,2440,ICMR/MoHFW Public Surveillance
+India,Kerala,2024-01-04,170,3,503751,6045,1563,2188,ICMR/MoHFW Public Surveillance
+India,Ladakh,2024-01-04,177,3,503895,6047,1623,2272,ICMR/MoHFW Public Surveillance
+India,Lakshadweep,2024-01-04,190,3,504183,6050,1743,2440,ICMR/MoHFW Public Surveillance
+India,Madhya Pradesh,2024-01-04,190,3,504183,6050,1743,2440,ICMR/MoHFW Public Surveillance
+India,Maharashtra,2024-01-04,177,3,503895,6047,1623,2272,ICMR/MoHFW Public Surveillance
+India,Manipur,2024-01-04,138,2,503029,6036,1262,1767,ICMR/MoHFW Public Surveillance
+India,Meghalaya,2024-01-04,184,3,504039,6048,1683,2356,ICMR/MoHFW Public Surveillance
+India,Mizoram,2024-01-04,138,2,503029,6036,1262,1767,ICMR/MoHFW Public Surveillance
+India,Nagaland,2024-01-04,177,3,503895,6047,1623,2272,ICMR/MoHFW Public Surveillance
+India,Odisha,2024-01-04,138,2,503029,6036,1262,1767,ICMR/MoHFW Public Surveillance
+India,Puducherry,2024-01-04,157,2,503461,6042,1442,2019,ICMR/MoHFW Public Surveillance
+India,Punjab,2024-01-04,151,2,503317,6040,1382,1935,ICMR/MoHFW Public Surveillance
+India,Rajasthan,2024-01-04,151,2,503317,6040,1382,1935,ICMR/MoHFW Public Surveillance
+India,Sikkim,2024-01-04,151,2,503317,6040,1382,1935,ICMR/MoHFW Public Surveillance
+India,Tamil Nadu,2024-01-04,170,3,503751,6045,1563,2188,ICMR/MoHFW Public Surveillance
+India,Telangana,2024-01-04,190,3,504183,6050,1743,2440,ICMR/MoHFW Public Surveillance
+India,Tripura,2024-01-04,164,2,503605,6043,1502,2103,ICMR/MoHFW Public Surveillance
+India,Uttar Pradesh,2024-01-04,157,2,503461,6042,1442,2019,ICMR/MoHFW Public Surveillance
+India,Uttarakhand,2024-01-04,131,2,502885,6035,1202,1683,ICMR/MoHFW Public Surveillance
+India,West Bengal,2024-01-04,184,3,504039,6048,1683,2356,ICMR/MoHFW Public Surveillance
+India,Andaman and Nicobar Islands,2024-01-05,196,3,504308,6052,1795,2513,ICMR/MoHFW Public Surveillance
+India,Andhra Pradesh,2024-01-05,135,2,502971,6036,1238,1733,ICMR/MoHFW Public Surveillance
+India,Arunachal Pradesh,2024-01-05,182,3,504010,6048,1671,2339,ICMR/MoHFW Public Surveillance
+India,Assam,2024-01-05,155,2,503418,6041,1424,1994,ICMR/MoHFW Public Surveillance
+India,Bihar,2024-01-05,155,2,503418,6041,1424,1994,ICMR/MoHFW Public Surveillance
+India,Chandigarh,2024-01-05,142,2,503120,6037,1300,1820,ICMR/MoHFW Public Surveillance
+India,Chhattisgarh,2024-01-05,189,3,504159,6050,1733,2426,ICMR/MoHFW Public Surveillance
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-05,162,2,503566,6043,1486,2080,ICMR/MoHFW Public Surveillance
+India,Delhi,2024-01-05,176,3,503862,6046,1609,2253,ICMR/MoHFW Public Surveillance
+India,Goa,2024-01-05,189,3,504159,6050,1733,2426,ICMR/MoHFW Public Surveillance
+India,Gujarat,2024-01-05,135,2,502971,6036,1238,1733,ICMR/MoHFW Public Surveillance
+India,Haryana,2024-01-05,162,2,503566,6043,1486,2080,ICMR/MoHFW Public Surveillance
+India,Himachal Pradesh,2024-01-05,176,3,503862,6046,1609,2253,ICMR/MoHFW Public Surveillance
+India,Jammu and Kashmir,2024-01-05,189,3,504159,6050,1733,2426,ICMR/MoHFW Public Surveillance
+India,Jharkhand,2024-01-05,155,2,503418,6041,1424,1994,ICMR/MoHFW Public Surveillance
+India,Karnataka,2024-01-05,196,3,504308,6052,1795,2513,ICMR/MoHFW Public Surveillance
+India,Kerala,2024-01-05,176,3,503862,6046,1609,2253,ICMR/MoHFW Public Surveillance
+India,Ladakh,2024-01-05,182,3,504010,6048,1671,2339,ICMR/MoHFW Public Surveillance
+India,Lakshadweep,2024-01-05,196,3,504308,6052,1795,2513,ICMR/MoHFW Public Surveillance
+India,Madhya Pradesh,2024-01-05,196,3,504308,6052,1795,2513,ICMR/MoHFW Public Surveillance
+India,Maharashtra,2024-01-05,182,3,504010,6048,1671,2339,ICMR/MoHFW Public Surveillance
+India,Manipur,2024-01-05,142,2,503120,6037,1300,1820,ICMR/MoHFW Public Surveillance
+India,Meghalaya,2024-01-05,189,3,504159,6050,1733,2426,ICMR/MoHFW Public Surveillance
+India,Mizoram,2024-01-05,142,2,503120,6037,1300,1820,ICMR/MoHFW Public Surveillance
+India,Nagaland,2024-01-05,182,3,504010,6048,1671,2339,ICMR/MoHFW Public Surveillance
+India,Odisha,2024-01-05,142,2,503120,6037,1300,1820,ICMR/MoHFW Public Surveillance
+India,Puducherry,2024-01-05,162,2,503566,6043,1486,2080,ICMR/MoHFW Public Surveillance
+India,Punjab,2024-01-05,155,2,503418,6041,1424,1994,ICMR/MoHFW Public Surveillance
+India,Rajasthan,2024-01-05,155,2,503418,6041,1424,1994,ICMR/MoHFW Public Surveillance
+India,Sikkim,2024-01-05,155,2,503418,6041,1424,1994,ICMR/MoHFW Public Surveillance
+India,Tamil Nadu,2024-01-05,176,3,503862,6046,1609,2253,ICMR/MoHFW Public Surveillance
+India,Telangana,2024-01-05,196,3,504308,6052,1795,2513,ICMR/MoHFW Public Surveillance
+India,Tripura,2024-01-05,169,3,503715,6045,1548,2167,ICMR/MoHFW Public Surveillance
+India,Uttar Pradesh,2024-01-05,162,2,503566,6043,1486,2080,ICMR/MoHFW Public Surveillance
+India,Uttarakhand,2024-01-05,135,2,502971,6036,1238,1733,ICMR/MoHFW Public Surveillance
+India,West Bengal,2024-01-05,189,3,504159,6050,1733,2426,ICMR/MoHFW Public Surveillance
+India,Andaman and Nicobar Islands,2024-01-06,202,3,504438,6053,1849,2589,ICMR/MoHFW Public Surveillance
+India,Andhra Pradesh,2024-01-06,139,2,503060,6037,1275,1785,ICMR/MoHFW Public Surveillance
+India,Arunachal Pradesh,2024-01-06,188,3,504133,6050,1722,2411,ICMR/MoHFW Public Surveillance
+India,Assam,2024-01-06,160,2,503518,6042,1466,2052,ICMR/MoHFW Public Surveillance
+India,Bihar,2024-01-06,160,2,503518,6042,1466,2052,ICMR/MoHFW Public Surveillance
+India,Chandigarh,2024-01-06,146,2,503214,6039,1339,1875,ICMR/MoHFW Public Surveillance
+India,Chhattisgarh,2024-01-06,195,3,504284,6051,1785,2499,ICMR/MoHFW Public Surveillance
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-06,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Delhi,2024-01-06,181,3,503979,6048,1658,2321,ICMR/MoHFW Public Surveillance
+India,Goa,2024-01-06,195,3,504284,6051,1785,2499,ICMR/MoHFW Public Surveillance
+India,Gujarat,2024-01-06,139,2,503060,6037,1275,1785,ICMR/MoHFW Public Surveillance
+India,Haryana,2024-01-06,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Himachal Pradesh,2024-01-06,181,3,503979,6048,1658,2321,ICMR/MoHFW Public Surveillance
+India,Jammu and Kashmir,2024-01-06,195,3,504284,6051,1785,2499,ICMR/MoHFW Public Surveillance
+India,Jharkhand,2024-01-06,160,2,503518,6042,1466,2052,ICMR/MoHFW Public Surveillance
+India,Karnataka,2024-01-06,202,3,504438,6053,1849,2589,ICMR/MoHFW Public Surveillance
+India,Kerala,2024-01-06,181,3,503979,6048,1658,2321,ICMR/MoHFW Public Surveillance
+India,Ladakh,2024-01-06,188,3,504133,6050,1722,2411,ICMR/MoHFW Public Surveillance
+India,Lakshadweep,2024-01-06,202,3,504438,6053,1849,2589,ICMR/MoHFW Public Surveillance
+India,Madhya Pradesh,2024-01-06,202,3,504438,6053,1849,2589,ICMR/MoHFW Public Surveillance
+India,Maharashtra,2024-01-06,188,3,504133,6050,1722,2411,ICMR/MoHFW Public Surveillance
+India,Manipur,2024-01-06,146,2,503214,6039,1339,1875,ICMR/MoHFW Public Surveillance
+India,Meghalaya,2024-01-06,195,3,504284,6051,1785,2499,ICMR/MoHFW Public Surveillance
+India,Mizoram,2024-01-06,146,2,503214,6039,1339,1875,ICMR/MoHFW Public Surveillance
+India,Nagaland,2024-01-06,188,3,504133,6050,1722,2411,ICMR/MoHFW Public Surveillance
+India,Odisha,2024-01-06,146,2,503214,6039,1339,1875,ICMR/MoHFW Public Surveillance
+India,Puducherry,2024-01-06,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Punjab,2024-01-06,160,2,503518,6042,1466,2052,ICMR/MoHFW Public Surveillance
+India,Rajasthan,2024-01-06,160,2,503518,6042,1466,2052,ICMR/MoHFW Public Surveillance
+India,Sikkim,2024-01-06,160,2,503518,6042,1466,2052,ICMR/MoHFW Public Surveillance
+India,Tamil Nadu,2024-01-06,181,3,503979,6048,1658,2321,ICMR/MoHFW Public Surveillance
+India,Telangana,2024-01-06,202,3,504438,6053,1849,2589,ICMR/MoHFW Public Surveillance
+India,Tripura,2024-01-06,174,3,503826,6046,1594,2232,ICMR/MoHFW Public Surveillance
+India,Uttar Pradesh,2024-01-06,167,3,503672,6044,1530,2142,ICMR/MoHFW Public Surveillance
+India,Uttarakhand,2024-01-06,139,2,503060,6037,1275,1785,ICMR/MoHFW Public Surveillance
+India,West Bengal,2024-01-06,195,3,504284,6051,1785,2499,ICMR/MoHFW Public Surveillance
+India,Andaman and Nicobar Islands,2024-01-07,208,3,504572,6055,1905,2667,ICMR/MoHFW Public Surveillance
+India,Andhra Pradesh,2024-01-07,143,2,503151,6038,1313,1838,ICMR/MoHFW Public Surveillance
+India,Arunachal Pradesh,2024-01-07,193,3,504255,6051,1773,2482,ICMR/MoHFW Public Surveillance
+India,Assam,2024-01-07,165,2,503624,6043,1510,2114,ICMR/MoHFW Public Surveillance
+India,Bihar,2024-01-07,165,2,503624,6043,1510,2114,ICMR/MoHFW Public Surveillance
+India,Chandigarh,2024-01-07,150,2,503310,6040,1379,1931,ICMR/MoHFW Public Surveillance
+India,Chhattisgarh,2024-01-07,201,3,504414,6053,1839,2575,ICMR/MoHFW Public Surveillance
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-07,172,3,503782,6045,1576,2206,ICMR/MoHFW Public Surveillance
+India,Delhi,2024-01-07,186,3,504097,6049,1707,2390,ICMR/MoHFW Public Surveillance
+India,Goa,2024-01-07,201,3,504414,6053,1839,2575,ICMR/MoHFW Public Surveillance
+India,Gujarat,2024-01-07,143,2,503151,6038,1313,1838,ICMR/MoHFW Public Surveillance
+India,Haryana,2024-01-07,172,3,503782,6045,1576,2206,ICMR/MoHFW Public Surveillance
+India,Himachal Pradesh,2024-01-07,186,3,504097,6049,1707,2390,ICMR/MoHFW Public Surveillance
+India,Jammu and Kashmir,2024-01-07,201,3,504414,6053,1839,2575,ICMR/MoHFW Public Surveillance
+India,Jharkhand,2024-01-07,165,2,503624,6043,1510,2114,ICMR/MoHFW Public Surveillance
+India,Karnataka,2024-01-07,208,3,504572,6055,1905,2667,ICMR/MoHFW Public Surveillance
+India,Kerala,2024-01-07,186,3,504097,6049,1707,2390,ICMR/MoHFW Public Surveillance
+India,Ladakh,2024-01-07,193,3,504255,6051,1773,2482,ICMR/MoHFW Public Surveillance
+India,Lakshadweep,2024-01-07,208,3,504572,6055,1905,2667,ICMR/MoHFW Public Surveillance
+India,Madhya Pradesh,2024-01-07,208,3,504572,6055,1905,2667,ICMR/MoHFW Public Surveillance
+India,Maharashtra,2024-01-07,193,3,504255,6051,1773,2482,ICMR/MoHFW Public Surveillance
+India,Manipur,2024-01-07,150,2,503310,6040,1379,1931,ICMR/MoHFW Public Surveillance
+India,Meghalaya,2024-01-07,201,3,504414,6053,1839,2575,ICMR/MoHFW Public Surveillance
+India,Mizoram,2024-01-07,150,2,503310,6040,1379,1931,ICMR/MoHFW Public Surveillance
+India,Nagaland,2024-01-07,193,3,504255,6051,1773,2482,ICMR/MoHFW Public Surveillance
+India,Odisha,2024-01-07,150,2,503310,6040,1379,1931,ICMR/MoHFW Public Surveillance
+India,Puducherry,2024-01-07,172,3,503782,6045,1576,2206,ICMR/MoHFW Public Surveillance
+India,Punjab,2024-01-07,165,2,503624,6043,1510,2114,ICMR/MoHFW Public Surveillance
+India,Rajasthan,2024-01-07,165,2,503624,6043,1510,2114,ICMR/MoHFW Public Surveillance
+India,Sikkim,2024-01-07,165,2,503624,6043,1510,2114,ICMR/MoHFW Public Surveillance
+India,Tamil Nadu,2024-01-07,186,3,504097,6049,1707,2390,ICMR/MoHFW Public Surveillance
+India,Telangana,2024-01-07,208,3,504572,6055,1905,2667,ICMR/MoHFW Public Surveillance
+India,Tripura,2024-01-07,179,3,503941,6047,1642,2299,ICMR/MoHFW Public Surveillance
+India,Uttar Pradesh,2024-01-07,172,3,503782,6045,1576,2206,ICMR/MoHFW Public Surveillance
+India,Uttarakhand,2024-01-07,143,2,503151,6038,1313,1838,ICMR/MoHFW Public Surveillance
+India,West Bengal,2024-01-07,201,3,504414,6053,1839,2575,ICMR/MoHFW Public Surveillance

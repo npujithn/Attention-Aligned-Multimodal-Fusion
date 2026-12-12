@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    letter-spacing: -0.011em;
+  }
+  h1, h2, h3, h4, h5, h6, .font-heading, .font-display {
+    font-family: 'Space Grotesk', -apple-system, sans-serif;
+    letter-spacing: -0.025em;
+  }
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Orange & Blue PowerBI Accent Glows */
+.glow-primary {
+  box-shadow: 0 4px 20px -2px rgba(37, 99, 235, 0.15);
+}
+
+.glow-orange {
+  box-shadow: 0 4px 20px -2px rgba(234, 88, 12, 0.15);
+}
+
+.glow-danger {
+  box-shadow: 0 4px 20px -2px rgba(234, 88, 12, 0.2);
+}
+
+/* Custom Light Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

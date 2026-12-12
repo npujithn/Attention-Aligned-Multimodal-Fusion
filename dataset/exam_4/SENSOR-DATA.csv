@@ -1,0 +1,253 @@
+country,state,date,avg_temp_c,humidity_pct,precipitation_mm
+India,Andaman and Nicobar Islands,2024-01-01,21.2,93.0,91.0
+India,Andhra Pradesh,2024-01-01,21.0,91.0,97.0
+India,Arunachal Pradesh,2024-01-01,21.8,92.0,89.5
+India,Assam,2024-01-01,22.0,92.5,95.5
+India,Bihar,2024-01-01,22.2,92.5,92.5
+India,Chandigarh,2024-01-01,21.8,91.5,91.0
+India,Chhattisgarh,2024-01-01,21.4,92.5,89.5
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-01,21.8,93.0,86.5
+India,Delhi,2024-01-01,22.0,91.5,94.0
+India,Goa,2024-01-01,21.4,92.5,92.5
+India,Gujarat,2024-01-01,21.4,91.0,86.5
+India,Haryana,2024-01-01,21.4,93.0,86.5
+India,Himachal Pradesh,2024-01-01,21.4,91.5,89.5
+India,Jammu and Kashmir,2024-01-01,21.4,92.5,88.0
+India,Jharkhand,2024-01-01,21.6,92.5,91.0
+India,Karnataka,2024-01-01,22.0,93.0,85.0
+India,Kerala,2024-01-01,21.4,91.5,92.5
+India,Ladakh,2024-01-01,21.8,92.0,97.0
+India,Lakshadweep,2024-01-01,22.2,93.0,88.0
+India,Madhya Pradesh,2024-01-01,21.4,93.0,88.0
+India,Maharashtra,2024-01-01,21.4,92.0,89.5
+India,Manipur,2024-01-01,21.2,91.5,94.0
+India,Meghalaya,2024-01-01,21.2,92.5,89.5
+India,Mizoram,2024-01-01,21.4,91.5,85.0
+India,Nagaland,2024-01-01,21.0,92.0,86.5
+India,Odisha,2024-01-01,21.8,91.5,94.0
+India,Puducherry,2024-01-01,21.6,93.0,95.5
+India,Punjab,2024-01-01,21.4,92.5,95.5
+India,Rajasthan,2024-01-01,22.2,92.5,88.0
+India,Sikkim,2024-01-01,22.0,92.5,86.5
+India,Tamil Nadu,2024-01-01,21.8,91.5,97.0
+India,Telangana,2024-01-01,22.0,93.0,88.0
+India,Tripura,2024-01-01,21.8,91.0,86.5
+India,Uttar Pradesh,2024-01-01,22.0,93.0,91.0
+India,Uttarakhand,2024-01-01,22.0,91.0,85.0
+India,West Bengal,2024-01-01,21.8,92.5,94.0
+India,Andaman and Nicobar Islands,2024-01-02,21.6,93.8,91.0
+India,Andhra Pradesh,2024-01-02,21.4,91.8,97.0
+India,Arunachal Pradesh,2024-01-02,22.2,92.8,89.5
+India,Assam,2024-01-02,22.4,93.3,95.5
+India,Bihar,2024-01-02,22.6,93.3,92.5
+India,Chandigarh,2024-01-02,22.2,92.3,91.0
+India,Chhattisgarh,2024-01-02,21.8,93.3,89.5
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-02,22.2,93.8,86.5
+India,Delhi,2024-01-02,22.4,92.3,94.0
+India,Goa,2024-01-02,21.8,93.3,92.5
+India,Gujarat,2024-01-02,21.8,91.8,86.5
+India,Haryana,2024-01-02,21.8,93.8,86.5
+India,Himachal Pradesh,2024-01-02,21.8,92.3,89.5
+India,Jammu and Kashmir,2024-01-02,21.8,93.3,88.0
+India,Jharkhand,2024-01-02,22.0,93.3,91.0
+India,Karnataka,2024-01-02,22.4,93.8,85.0
+India,Kerala,2024-01-02,21.8,92.3,92.5
+India,Ladakh,2024-01-02,22.2,92.8,97.0
+India,Lakshadweep,2024-01-02,22.6,93.8,88.0
+India,Madhya Pradesh,2024-01-02,21.8,93.8,88.0
+India,Maharashtra,2024-01-02,21.8,92.8,89.5
+India,Manipur,2024-01-02,21.6,92.3,94.0
+India,Meghalaya,2024-01-02,21.6,93.3,89.5
+India,Mizoram,2024-01-02,21.8,92.3,85.0
+India,Nagaland,2024-01-02,21.4,92.8,86.5
+India,Odisha,2024-01-02,22.2,92.3,94.0
+India,Puducherry,2024-01-02,22.0,93.8,95.5
+India,Punjab,2024-01-02,21.8,93.3,95.5
+India,Rajasthan,2024-01-02,22.6,93.3,88.0
+India,Sikkim,2024-01-02,22.4,93.3,86.5
+India,Tamil Nadu,2024-01-02,22.2,92.3,97.0
+India,Telangana,2024-01-02,22.4,93.8,88.0
+India,Tripura,2024-01-02,22.2,91.8,86.5
+India,Uttar Pradesh,2024-01-02,22.4,93.8,91.0
+India,Uttarakhand,2024-01-02,22.4,91.8,85.0
+India,West Bengal,2024-01-02,22.2,93.3,94.0
+India,Andaman and Nicobar Islands,2024-01-03,22.0,94.6,91.0
+India,Andhra Pradesh,2024-01-03,21.8,92.6,97.0
+India,Arunachal Pradesh,2024-01-03,22.6,93.6,89.5
+India,Assam,2024-01-03,22.8,94.1,95.5
+India,Bihar,2024-01-03,23.0,94.1,92.5
+India,Chandigarh,2024-01-03,22.6,93.1,91.0
+India,Chhattisgarh,2024-01-03,22.2,94.1,89.5
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-03,22.6,94.6,86.5
+India,Delhi,2024-01-03,22.8,93.1,94.0
+India,Goa,2024-01-03,22.2,94.1,92.5
+India,Gujarat,2024-01-03,22.2,92.6,86.5
+India,Haryana,2024-01-03,22.2,94.6,86.5
+India,Himachal Pradesh,2024-01-03,22.2,93.1,89.5
+India,Jammu and Kashmir,2024-01-03,22.2,94.1,88.0
+India,Jharkhand,2024-01-03,22.4,94.1,91.0
+India,Karnataka,2024-01-03,22.8,94.6,85.0
+India,Kerala,2024-01-03,22.2,93.1,92.5
+India,Ladakh,2024-01-03,22.6,93.6,97.0
+India,Lakshadweep,2024-01-03,23.0,94.6,88.0
+India,Madhya Pradesh,2024-01-03,22.2,94.6,88.0
+India,Maharashtra,2024-01-03,22.2,93.6,89.5
+India,Manipur,2024-01-03,22.0,93.1,94.0
+India,Meghalaya,2024-01-03,22.0,94.1,89.5
+India,Mizoram,2024-01-03,22.2,93.1,85.0
+India,Nagaland,2024-01-03,21.8,93.6,86.5
+India,Odisha,2024-01-03,22.6,93.1,94.0
+India,Puducherry,2024-01-03,22.4,94.6,95.5
+India,Punjab,2024-01-03,22.2,94.1,95.5
+India,Rajasthan,2024-01-03,23.0,94.1,88.0
+India,Sikkim,2024-01-03,22.8,94.1,86.5
+India,Tamil Nadu,2024-01-03,22.6,93.1,97.0
+India,Telangana,2024-01-03,22.8,94.6,88.0
+India,Tripura,2024-01-03,22.6,92.6,86.5
+India,Uttar Pradesh,2024-01-03,22.8,94.6,91.0
+India,Uttarakhand,2024-01-03,22.8,92.6,85.0
+India,West Bengal,2024-01-03,22.6,94.1,94.0
+India,Andaman and Nicobar Islands,2024-01-04,22.4,95.4,91.0
+India,Andhra Pradesh,2024-01-04,22.2,93.4,97.0
+India,Arunachal Pradesh,2024-01-04,23.0,94.4,89.5
+India,Assam,2024-01-04,23.2,94.9,95.5
+India,Bihar,2024-01-04,23.4,94.9,92.5
+India,Chandigarh,2024-01-04,23.0,93.9,91.0
+India,Chhattisgarh,2024-01-04,22.6,94.9,89.5
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-04,23.0,95.4,86.5
+India,Delhi,2024-01-04,23.2,93.9,94.0
+India,Goa,2024-01-04,22.6,94.9,92.5
+India,Gujarat,2024-01-04,22.6,93.4,86.5
+India,Haryana,2024-01-04,22.6,95.4,86.5
+India,Himachal Pradesh,2024-01-04,22.6,93.9,89.5
+India,Jammu and Kashmir,2024-01-04,22.6,94.9,88.0
+India,Jharkhand,2024-01-04,22.8,94.9,91.0
+India,Karnataka,2024-01-04,23.2,95.4,85.0
+India,Kerala,2024-01-04,22.6,93.9,92.5
+India,Ladakh,2024-01-04,23.0,94.4,97.0
+India,Lakshadweep,2024-01-04,23.4,95.4,88.0
+India,Madhya Pradesh,2024-01-04,22.6,95.4,88.0
+India,Maharashtra,2024-01-04,22.6,94.4,89.5
+India,Manipur,2024-01-04,22.4,93.9,94.0
+India,Meghalaya,2024-01-04,22.4,94.9,89.5
+India,Mizoram,2024-01-04,22.6,93.9,85.0
+India,Nagaland,2024-01-04,22.2,94.4,86.5
+India,Odisha,2024-01-04,23.0,93.9,94.0
+India,Puducherry,2024-01-04,22.8,95.4,95.5
+India,Punjab,2024-01-04,22.6,94.9,95.5
+India,Rajasthan,2024-01-04,23.4,94.9,88.0
+India,Sikkim,2024-01-04,23.2,94.9,86.5
+India,Tamil Nadu,2024-01-04,23.0,93.9,97.0
+India,Telangana,2024-01-04,23.2,95.4,88.0
+India,Tripura,2024-01-04,23.0,93.4,86.5
+India,Uttar Pradesh,2024-01-04,23.2,95.4,91.0
+India,Uttarakhand,2024-01-04,23.2,93.4,85.0
+India,West Bengal,2024-01-04,23.0,94.9,94.0
+India,Andaman and Nicobar Islands,2024-01-05,22.8,96.2,91.0
+India,Andhra Pradesh,2024-01-05,22.6,94.2,97.0
+India,Arunachal Pradesh,2024-01-05,23.4,95.2,89.5
+India,Assam,2024-01-05,23.6,95.7,95.5
+India,Bihar,2024-01-05,23.8,95.7,92.5
+India,Chandigarh,2024-01-05,23.4,94.7,91.0
+India,Chhattisgarh,2024-01-05,23.0,95.7,89.5
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-05,23.4,96.2,86.5
+India,Delhi,2024-01-05,23.6,94.7,94.0
+India,Goa,2024-01-05,23.0,95.7,92.5
+India,Gujarat,2024-01-05,23.0,94.2,86.5
+India,Haryana,2024-01-05,23.0,96.2,86.5
+India,Himachal Pradesh,2024-01-05,23.0,94.7,89.5
+India,Jammu and Kashmir,2024-01-05,23.0,95.7,88.0
+India,Jharkhand,2024-01-05,23.2,95.7,91.0
+India,Karnataka,2024-01-05,23.6,96.2,85.0
+India,Kerala,2024-01-05,23.0,94.7,92.5
+India,Ladakh,2024-01-05,23.4,95.2,97.0
+India,Lakshadweep,2024-01-05,23.8,96.2,88.0
+India,Madhya Pradesh,2024-01-05,23.0,96.2,88.0
+India,Maharashtra,2024-01-05,23.0,95.2,89.5
+India,Manipur,2024-01-05,22.8,94.7,94.0
+India,Meghalaya,2024-01-05,22.8,95.7,89.5
+India,Mizoram,2024-01-05,23.0,94.7,85.0
+India,Nagaland,2024-01-05,22.6,95.2,86.5
+India,Odisha,2024-01-05,23.4,94.7,94.0
+India,Puducherry,2024-01-05,23.2,96.2,95.5
+India,Punjab,2024-01-05,23.0,95.7,95.5
+India,Rajasthan,2024-01-05,23.8,95.7,88.0
+India,Sikkim,2024-01-05,23.6,95.7,86.5
+India,Tamil Nadu,2024-01-05,23.4,94.7,97.0
+India,Telangana,2024-01-05,23.6,96.2,88.0
+India,Tripura,2024-01-05,23.4,94.2,86.5
+India,Uttar Pradesh,2024-01-05,23.6,96.2,91.0
+India,Uttarakhand,2024-01-05,23.6,94.2,85.0
+India,West Bengal,2024-01-05,23.4,95.7,94.0
+India,Andaman and Nicobar Islands,2024-01-06,23.2,97.0,91.0
+India,Andhra Pradesh,2024-01-06,23.0,95.0,97.0
+India,Arunachal Pradesh,2024-01-06,23.8,96.0,89.5
+India,Assam,2024-01-06,24.0,96.5,95.5
+India,Bihar,2024-01-06,24.2,96.5,92.5
+India,Chandigarh,2024-01-06,23.8,95.5,91.0
+India,Chhattisgarh,2024-01-06,23.4,96.5,89.5
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-06,23.8,97.0,86.5
+India,Delhi,2024-01-06,24.0,95.5,94.0
+India,Goa,2024-01-06,23.4,96.5,92.5
+India,Gujarat,2024-01-06,23.4,95.0,86.5
+India,Haryana,2024-01-06,23.4,97.0,86.5
+India,Himachal Pradesh,2024-01-06,23.4,95.5,89.5
+India,Jammu and Kashmir,2024-01-06,23.4,96.5,88.0
+India,Jharkhand,2024-01-06,23.6,96.5,91.0
+India,Karnataka,2024-01-06,24.0,97.0,85.0
+India,Kerala,2024-01-06,23.4,95.5,92.5
+India,Ladakh,2024-01-06,23.8,96.0,97.0
+India,Lakshadweep,2024-01-06,24.2,97.0,88.0
+India,Madhya Pradesh,2024-01-06,23.4,97.0,88.0
+India,Maharashtra,2024-01-06,23.4,96.0,89.5
+India,Manipur,2024-01-06,23.2,95.5,94.0
+India,Meghalaya,2024-01-06,23.2,96.5,89.5
+India,Mizoram,2024-01-06,23.4,95.5,85.0
+India,Nagaland,2024-01-06,23.0,96.0,86.5
+India,Odisha,2024-01-06,23.8,95.5,94.0
+India,Puducherry,2024-01-06,23.6,97.0,95.5
+India,Punjab,2024-01-06,23.4,96.5,95.5
+India,Rajasthan,2024-01-06,24.2,96.5,88.0
+India,Sikkim,2024-01-06,24.0,96.5,86.5
+India,Tamil Nadu,2024-01-06,23.8,95.5,97.0
+India,Telangana,2024-01-06,24.0,97.0,88.0
+India,Tripura,2024-01-06,23.8,95.0,86.5
+India,Uttar Pradesh,2024-01-06,24.0,97.0,91.0
+India,Uttarakhand,2024-01-06,24.0,95.0,85.0
+India,West Bengal,2024-01-06,23.8,96.5,94.0
+India,Andaman and Nicobar Islands,2024-01-07,23.6,97.8,91.0
+India,Andhra Pradesh,2024-01-07,23.4,95.8,97.0
+India,Arunachal Pradesh,2024-01-07,24.2,96.8,89.5
+India,Assam,2024-01-07,24.4,97.3,95.5
+India,Bihar,2024-01-07,24.6,97.3,92.5
+India,Chandigarh,2024-01-07,24.2,96.3,91.0
+India,Chhattisgarh,2024-01-07,23.8,97.3,89.5
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-07,24.2,97.8,86.5
+India,Delhi,2024-01-07,24.4,96.3,94.0
+India,Goa,2024-01-07,23.8,97.3,92.5
+India,Gujarat,2024-01-07,23.8,95.8,86.5
+India,Haryana,2024-01-07,23.8,97.8,86.5
+India,Himachal Pradesh,2024-01-07,23.8,96.3,89.5
+India,Jammu and Kashmir,2024-01-07,23.8,97.3,88.0
+India,Jharkhand,2024-01-07,24.0,97.3,91.0
+India,Karnataka,2024-01-07,24.4,97.8,85.0
+India,Kerala,2024-01-07,23.8,96.3,92.5
+India,Ladakh,2024-01-07,24.2,96.8,97.0
+India,Lakshadweep,2024-01-07,24.6,97.8,88.0
+India,Madhya Pradesh,2024-01-07,23.8,97.8,88.0
+India,Maharashtra,2024-01-07,23.8,96.8,89.5
+India,Manipur,2024-01-07,23.6,96.3,94.0
+India,Meghalaya,2024-01-07,23.6,97.3,89.5
+India,Mizoram,2024-01-07,23.8,96.3,85.0
+India,Nagaland,2024-01-07,23.4,96.8,86.5
+India,Odisha,2024-01-07,24.2,96.3,94.0
+India,Puducherry,2024-01-07,24.0,97.8,95.5
+India,Punjab,2024-01-07,23.8,97.3,95.5
+India,Rajasthan,2024-01-07,24.6,97.3,88.0
+India,Sikkim,2024-01-07,24.4,97.3,86.5
+India,Tamil Nadu,2024-01-07,24.2,96.3,97.0
+India,Telangana,2024-01-07,24.4,97.8,88.0
+India,Tripura,2024-01-07,24.2,95.8,86.5
+India,Uttar Pradesh,2024-01-07,24.4,97.8,91.0
+India,Uttarakhand,2024-01-07,24.4,95.8,85.0
+India,West Bengal,2024-01-07,24.2,97.3,94.0

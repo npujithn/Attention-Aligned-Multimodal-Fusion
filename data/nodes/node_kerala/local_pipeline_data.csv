@@ -1,0 +1,15 @@
+date,state,active_cases,new_cases,discharged,total_deaths,temp,humidity,precip,search_interest,spatial_score,density_type,osm_url
+2024-01-01,Kerala,447.0,54.0,44509746.0,533361.0,20.9,91.7,6.4,47.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-01-16,Kerala,447.0,54.0,44509746.0,533414.0,20.0,91.3,6.9,26.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-02-01,Kerala,447.0,54.0,44509746.0,533445.0,24.9,99.0,6.8,32.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-03-01,Kerala,447.0,54.0,44509746.0,533478.0,23.6,97.6,6.7,31.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-04-01,Kerala,447.0,54.0,44509746.0,533552.0,33.7,85.8,6.9,51.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-05-01,Kerala,447.0,54.0,44509746.0,533585.0,36.8,62.3,6.8,43.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-06-01,Kerala,447.0,54.0,44509746.0,533612.0,39.4,69.9,22.3,30.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-07-01,Kerala,447.0,54.0,44509746.0,533622.0,30.6,82.0,11.3,46.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-08-01,Kerala,447.0,54.0,44509746.0,533623.0,33.3,90.9,8.4,30.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-08-03,Kerala,447.0,54.0,44509746.0,533623.0,32.0,58.1,9.4,28.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2024-09-23,Kerala,447.0,54.0,44509746.0,533646.0,27.1,76.8,9.2,31.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2025-05-22,Kerala,540.0,65.0,44509746.0,533646.0,36.2,92.0,9.7,58.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2025-05-26,Kerala,2121.0,255.0,44509746.0,533646.0,34.9,99.0,7.6,36.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India
+2025-06-02,Kerala,8318.0,998.0,44509746.0,32.0,35.6,78.6,20.3,31.0,0.86,High Urban Density,https://www.openstreetmap.org/search?query=Kerala%2C%20India

@@ -1,0 +1,15 @@
+date,state,active_cases,new_cases,discharged,total_deaths,temp,humidity,precip,search_interest,spatial_score,density_type,osm_url
+2024-01-01,Tamil Nadu,383.0,46.0,44509746.0,533361.0,21.4,89.7,5.6,44.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-01-16,Tamil Nadu,383.0,46.0,44509746.0,533414.0,20.5,89.3,6.1,23.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-02-01,Tamil Nadu,383.0,46.0,44509746.0,533445.0,25.4,98.5,6.0,29.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-03-01,Tamil Nadu,383.0,46.0,44509746.0,533478.0,24.1,95.6,5.9,28.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-04-01,Tamil Nadu,383.0,46.0,44509746.0,533552.0,34.2,83.8,6.1,48.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-05-01,Tamil Nadu,383.0,46.0,44509746.0,533585.0,37.3,60.3,6.0,40.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-06-01,Tamil Nadu,383.0,46.0,44509746.0,533612.0,39.9,67.9,21.5,27.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-07-01,Tamil Nadu,383.0,46.0,44509746.0,533622.0,31.1,80.0,10.5,43.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-08-01,Tamil Nadu,383.0,46.0,44509746.0,533623.0,33.8,88.9,7.6,27.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-08-03,Tamil Nadu,383.0,46.0,44509746.0,533623.0,32.5,56.1,8.6,25.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2024-09-23,Tamil Nadu,383.0,46.0,44509746.0,533646.0,27.6,74.8,8.4,28.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2025-05-22,Tamil Nadu,463.0,56.0,44509746.0,533646.0,36.7,90.0,8.9,55.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2025-05-26,Tamil Nadu,1818.0,218.0,44509746.0,533646.0,35.4,99.0,6.8,33.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India
+2025-06-02,Tamil Nadu,7130.0,856.0,44509746.0,32.0,36.1,76.6,19.5,28.0,0.87,High Urban Density,https://www.openstreetmap.org/search?query=Tamil%20Nadu%2C%20India

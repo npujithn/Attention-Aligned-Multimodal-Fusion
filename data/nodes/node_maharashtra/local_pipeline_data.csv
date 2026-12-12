@@ -1,0 +1,15 @@
+date,state,active_cases,new_cases,discharged,total_deaths,temp,humidity,precip,search_interest,spatial_score,density_type,osm_url
+2024-01-01,Maharashtra,596.0,72.0,44509746.0,533361.0,20.4,87.7,4.8,50.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-01-16,Maharashtra,596.0,72.0,44509746.0,533414.0,19.5,87.3,5.3,29.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-02-01,Maharashtra,596.0,72.0,44509746.0,533445.0,24.4,96.5,5.2,35.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-03-01,Maharashtra,596.0,72.0,44509746.0,533478.0,23.1,93.6,5.1,34.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-04-01,Maharashtra,596.0,72.0,44509746.0,533552.0,33.2,81.8,5.3,54.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-05-01,Maharashtra,596.0,72.0,44509746.0,533585.0,36.3,58.3,5.2,46.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-06-01,Maharashtra,596.0,72.0,44509746.0,533612.0,38.9,65.9,20.7,33.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-07-01,Maharashtra,596.0,72.0,44509746.0,533622.0,30.1,78.0,9.7,49.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-08-01,Maharashtra,596.0,72.0,44509746.0,533623.0,32.8,86.9,6.8,33.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-08-03,Maharashtra,596.0,72.0,44509746.0,533623.0,31.5,54.1,7.8,31.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2024-09-23,Maharashtra,596.0,72.0,44509746.0,533646.0,26.6,72.8,7.6,34.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2025-05-22,Maharashtra,720.0,86.0,44509746.0,533646.0,35.7,88.0,8.1,61.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2025-05-26,Maharashtra,2828.0,339.0,44509746.0,533646.0,34.4,99.0,6.0,39.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India
+2025-06-02,Maharashtra,11091.0,1331.0,44509746.0,32.0,35.1,74.6,18.7,34.0,0.91,High Urban Density,https://www.openstreetmap.org/search?query=Maharashtra%2C%20India

@@ -1,0 +1,15 @@
+date,state,active_cases,new_cases,discharged,total_deaths,temp,humidity,precip,search_interest,spatial_score,density_type,osm_url
+2024-01-01,Delhi,511.0,61.0,44509746.0,533361.0,18.9,83.7,3.2,54.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-01-16,Delhi,511.0,61.0,44509746.0,533414.0,18.0,83.3,3.7,33.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-02-01,Delhi,511.0,61.0,44509746.0,533445.0,22.9,92.5,3.6,39.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-03-01,Delhi,511.0,61.0,44509746.0,533478.0,21.6,89.6,3.5,38.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-04-01,Delhi,511.0,61.0,44509746.0,533552.0,31.7,77.8,3.7,58.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-05-01,Delhi,511.0,61.0,44509746.0,533585.0,34.8,54.3,3.6,50.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-06-01,Delhi,511.0,61.0,44509746.0,533612.0,37.4,61.9,19.1,37.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-07-01,Delhi,511.0,61.0,44509746.0,533622.0,28.6,74.0,8.1,53.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-08-01,Delhi,511.0,61.0,44509746.0,533623.0,31.3,82.9,5.2,37.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-08-03,Delhi,511.0,61.0,44509746.0,533623.0,30.0,50.1,6.2,35.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2024-09-23,Delhi,511.0,61.0,44509746.0,533646.0,25.1,68.8,6.0,38.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2025-05-22,Delhi,617.0,74.0,44509746.0,533646.0,34.2,84.0,6.5,65.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2025-05-26,Delhi,2424.0,291.0,44509746.0,533646.0,32.9,95.0,4.4,43.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India
+2025-06-02,Delhi,9506.0,1141.0,44509746.0,32.0,33.6,70.6,17.1,38.0,0.95,Metropolitan Core Hub,https://www.openstreetmap.org/search?query=Delhi%2C%20India

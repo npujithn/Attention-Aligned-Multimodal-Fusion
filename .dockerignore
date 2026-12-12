@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+.git/
+node_modules/
+frontend/node_modules/
+.vscode/
+.idea/

@@ -1,0 +1,505 @@
+country,state,date,search_term,search_interest
+India,Andaman and Nicobar Islands,2024-01-01,covid symptoms india,18
+India,Andhra Pradesh,2024-01-01,covid symptoms india,37
+India,Arunachal Pradesh,2024-01-01,covid symptoms india,20
+India,Assam,2024-01-01,covid symptoms india,29
+India,Bihar,2024-01-01,covid symptoms india,34
+India,Chandigarh,2024-01-01,covid symptoms india,37
+India,Chhattisgarh,2024-01-01,covid symptoms india,30
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-01,covid symptoms india,24
+India,Delhi,2024-01-01,covid symptoms india,54
+India,Goa,2024-01-01,covid symptoms india,34
+India,Gujarat,2024-01-01,covid symptoms india,38
+India,Haryana,2024-01-01,covid symptoms india,36
+India,Himachal Pradesh,2024-01-01,covid symptoms india,26
+India,Jammu and Kashmir,2024-01-01,covid symptoms india,27
+India,Jharkhand,2024-01-01,covid symptoms india,29
+India,Karnataka,2024-01-01,covid symptoms india,46
+India,Kerala,2024-01-01,covid symptoms india,47
+India,Ladakh,2024-01-01,covid symptoms india,17
+India,Lakshadweep,2024-01-01,covid symptoms india,14
+India,Madhya Pradesh,2024-01-01,covid symptoms india,32
+India,Maharashtra,2024-01-01,covid symptoms india,50
+India,Manipur,2024-01-01,covid symptoms india,24
+India,Meghalaya,2024-01-01,covid symptoms india,23
+India,Mizoram,2024-01-01,covid symptoms india,23
+India,Nagaland,2024-01-01,covid symptoms india,22
+India,Odisha,2024-01-01,covid symptoms india,30
+India,Puducherry,2024-01-01,covid symptoms india,33
+India,Punjab,2024-01-01,covid symptoms india,35
+India,Rajasthan,2024-01-01,covid symptoms india,36
+India,Sikkim,2024-01-01,covid symptoms india,20
+India,Tamil Nadu,2024-01-01,covid symptoms india,44
+India,Telangana,2024-01-01,covid symptoms india,39
+India,Tripura,2024-01-01,covid symptoms india,24
+India,Uttar Pradesh,2024-01-01,covid symptoms india,40
+India,Uttarakhand,2024-01-01,covid symptoms india,28
+India,West Bengal,2024-01-01,covid symptoms india,42
+India,Andaman and Nicobar Islands,2024-01-16,covid symptoms india,5
+India,Andhra Pradesh,2024-01-16,covid symptoms india,16
+India,Arunachal Pradesh,2024-01-16,covid symptoms india,5
+India,Assam,2024-01-16,covid symptoms india,8
+India,Bihar,2024-01-16,covid symptoms india,13
+India,Chandigarh,2024-01-16,covid symptoms india,16
+India,Chhattisgarh,2024-01-16,covid symptoms india,9
+India,Dadra and Nagar Haveli and Daman and Diu,2024-01-16,covid symptoms india,5
+India,Delhi,2024-01-16,covid symptoms india,33
+India,Goa,2024-01-16,covid symptoms india,13
+India,Gujarat,2024-01-16,covid symptoms india,17
+India,Haryana,2024-01-16,covid symptoms india,15
+India,Himachal Pradesh,2024-01-16,covid symptoms india,5
+India,Jammu and Kashmir,2024-01-16,covid symptoms india,6
+India,Jharkhand,2024-01-16,covid symptoms india,8
+India,Karnataka,2024-01-16,covid symptoms india,25
+India,Kerala,2024-01-16,covid symptoms india,26
+India,Ladakh,2024-01-16,covid symptoms india,5
+India,Lakshadweep,2024-01-16,covid symptoms india,5
+India,Madhya Pradesh,2024-01-16,covid symptoms india,11
+India,Maharashtra,2024-01-16,covid symptoms india,29
+India,Manipur,2024-01-16,covid symptoms india,5
+India,Meghalaya,2024-01-16,covid symptoms india,5
+India,Mizoram,2024-01-16,covid symptoms india,5
+India,Nagaland,2024-01-16,covid symptoms india,5
+India,Odisha,2024-01-16,covid symptoms india,9
+India,Puducherry,2024-01-16,covid symptoms india,12
+India,Punjab,2024-01-16,covid symptoms india,14
+India,Rajasthan,2024-01-16,covid symptoms india,15
+India,Sikkim,2024-01-16,covid symptoms india,5
+India,Tamil Nadu,2024-01-16,covid symptoms india,23
+India,Telangana,2024-01-16,covid symptoms india,18
+India,Tripura,2024-01-16,covid symptoms india,5
+India,Uttar Pradesh,2024-01-16,covid symptoms india,19
+India,Uttarakhand,2024-01-16,covid symptoms india,7
+India,West Bengal,2024-01-16,covid symptoms india,21
+India,Andaman and Nicobar Islands,2024-02-01,covid symptoms india,5
+India,Andhra Pradesh,2024-02-01,covid symptoms india,22
+India,Arunachal Pradesh,2024-02-01,covid symptoms india,5
+India,Assam,2024-02-01,covid symptoms india,14
+India,Bihar,2024-02-01,covid symptoms india,19
+India,Chandigarh,2024-02-01,covid symptoms india,22
+India,Chhattisgarh,2024-02-01,covid symptoms india,15
+India,Dadra and Nagar Haveli and Daman and Diu,2024-02-01,covid symptoms india,9
+India,Delhi,2024-02-01,covid symptoms india,39
+India,Goa,2024-02-01,covid symptoms india,19
+India,Gujarat,2024-02-01,covid symptoms india,23
+India,Haryana,2024-02-01,covid symptoms india,21
+India,Himachal Pradesh,2024-02-01,covid symptoms india,11
+India,Jammu and Kashmir,2024-02-01,covid symptoms india,12
+India,Jharkhand,2024-02-01,covid symptoms india,14
+India,Karnataka,2024-02-01,covid symptoms india,31
+India,Kerala,2024-02-01,covid symptoms india,32
+India,Ladakh,2024-02-01,covid symptoms india,5
+India,Lakshadweep,2024-02-01,covid symptoms india,5
+India,Madhya Pradesh,2024-02-01,covid symptoms india,17
+India,Maharashtra,2024-02-01,covid symptoms india,35
+India,Manipur,2024-02-01,covid symptoms india,9
+India,Meghalaya,2024-02-01,covid symptoms india,8
+India,Mizoram,2024-02-01,covid symptoms india,8
+India,Nagaland,2024-02-01,covid symptoms india,7
+India,Odisha,2024-02-01,covid symptoms india,15
+India,Puducherry,2024-02-01,covid symptoms india,18
+India,Punjab,2024-02-01,covid symptoms india,20
+India,Rajasthan,2024-02-01,covid symptoms india,21
+India,Sikkim,2024-02-01,covid symptoms india,5
+India,Tamil Nadu,2024-02-01,covid symptoms india,29
+India,Telangana,2024-02-01,covid symptoms india,24
+India,Tripura,2024-02-01,covid symptoms india,9
+India,Uttar Pradesh,2024-02-01,covid symptoms india,25
+India,Uttarakhand,2024-02-01,covid symptoms india,13
+India,West Bengal,2024-02-01,covid symptoms india,27
+India,Andaman and Nicobar Islands,2024-03-01,covid symptoms india,5
+India,Andhra Pradesh,2024-03-01,covid symptoms india,21
+India,Arunachal Pradesh,2024-03-01,covid symptoms india,5
+India,Assam,2024-03-01,covid symptoms india,13
+India,Bihar,2024-03-01,covid symptoms india,18
+India,Chandigarh,2024-03-01,covid symptoms india,21
+India,Chhattisgarh,2024-03-01,covid symptoms india,14
+India,Dadra and Nagar Haveli and Daman and Diu,2024-03-01,covid symptoms india,8
+India,Delhi,2024-03-01,covid symptoms india,38
+India,Goa,2024-03-01,covid symptoms india,18
+India,Gujarat,2024-03-01,covid symptoms india,22
+India,Haryana,2024-03-01,covid symptoms india,20
+India,Himachal Pradesh,2024-03-01,covid symptoms india,10
+India,Jammu and Kashmir,2024-03-01,covid symptoms india,11
+India,Jharkhand,2024-03-01,covid symptoms india,13
+India,Karnataka,2024-03-01,covid symptoms india,30
+India,Kerala,2024-03-01,covid symptoms india,31
+India,Ladakh,2024-03-01,covid symptoms india,5
+India,Lakshadweep,2024-03-01,covid symptoms india,5
+India,Madhya Pradesh,2024-03-01,covid symptoms india,16
+India,Maharashtra,2024-03-01,covid symptoms india,34
+India,Manipur,2024-03-01,covid symptoms india,8
+India,Meghalaya,2024-03-01,covid symptoms india,7
+India,Mizoram,2024-03-01,covid symptoms india,7
+India,Nagaland,2024-03-01,covid symptoms india,6
+India,Odisha,2024-03-01,covid symptoms india,14
+India,Puducherry,2024-03-01,covid symptoms india,17
+India,Punjab,2024-03-01,covid symptoms india,19
+India,Rajasthan,2024-03-01,covid symptoms india,20
+India,Sikkim,2024-03-01,covid symptoms india,5
+India,Tamil Nadu,2024-03-01,covid symptoms india,28
+India,Telangana,2024-03-01,covid symptoms india,23
+India,Tripura,2024-03-01,covid symptoms india,8
+India,Uttar Pradesh,2024-03-01,covid symptoms india,24
+India,Uttarakhand,2024-03-01,covid symptoms india,12
+India,West Bengal,2024-03-01,covid symptoms india,26
+India,Andaman and Nicobar Islands,2024-04-01,covid symptoms india,22
+India,Andhra Pradesh,2024-04-01,covid symptoms india,41
+India,Arunachal Pradesh,2024-04-01,covid symptoms india,24
+India,Assam,2024-04-01,covid symptoms india,33
+India,Bihar,2024-04-01,covid symptoms india,38
+India,Chandigarh,2024-04-01,covid symptoms india,41
+India,Chhattisgarh,2024-04-01,covid symptoms india,34
+India,Dadra and Nagar Haveli and Daman and Diu,2024-04-01,covid symptoms india,28
+India,Delhi,2024-04-01,covid symptoms india,58
+India,Goa,2024-04-01,covid symptoms india,38
+India,Gujarat,2024-04-01,covid symptoms india,42
+India,Haryana,2024-04-01,covid symptoms india,40
+India,Himachal Pradesh,2024-04-01,covid symptoms india,30
+India,Jammu and Kashmir,2024-04-01,covid symptoms india,31
+India,Jharkhand,2024-04-01,covid symptoms india,33
+India,Karnataka,2024-04-01,covid symptoms india,50
+India,Kerala,2024-04-01,covid symptoms india,51
+India,Ladakh,2024-04-01,covid symptoms india,21
+India,Lakshadweep,2024-04-01,covid symptoms india,18
+India,Madhya Pradesh,2024-04-01,covid symptoms india,36
+India,Maharashtra,2024-04-01,covid symptoms india,54
+India,Manipur,2024-04-01,covid symptoms india,28
+India,Meghalaya,2024-04-01,covid symptoms india,27
+India,Mizoram,2024-04-01,covid symptoms india,27
+India,Nagaland,2024-04-01,covid symptoms india,26
+India,Odisha,2024-04-01,covid symptoms india,34
+India,Puducherry,2024-04-01,covid symptoms india,37
+India,Punjab,2024-04-01,covid symptoms india,39
+India,Rajasthan,2024-04-01,covid symptoms india,40
+India,Sikkim,2024-04-01,covid symptoms india,24
+India,Tamil Nadu,2024-04-01,covid symptoms india,48
+India,Telangana,2024-04-01,covid symptoms india,43
+India,Tripura,2024-04-01,covid symptoms india,28
+India,Uttar Pradesh,2024-04-01,covid symptoms india,44
+India,Uttarakhand,2024-04-01,covid symptoms india,32
+India,West Bengal,2024-04-01,covid symptoms india,46
+India,Andaman and Nicobar Islands,2024-05-01,covid symptoms india,14
+India,Andhra Pradesh,2024-05-01,covid symptoms india,33
+India,Arunachal Pradesh,2024-05-01,covid symptoms india,16
+India,Assam,2024-05-01,covid symptoms india,25
+India,Bihar,2024-05-01,covid symptoms india,30
+India,Chandigarh,2024-05-01,covid symptoms india,33
+India,Chhattisgarh,2024-05-01,covid symptoms india,26
+India,Dadra and Nagar Haveli and Daman and Diu,2024-05-01,covid symptoms india,20
+India,Delhi,2024-05-01,covid symptoms india,50
+India,Goa,2024-05-01,covid symptoms india,30
+India,Gujarat,2024-05-01,covid symptoms india,34
+India,Haryana,2024-05-01,covid symptoms india,32
+India,Himachal Pradesh,2024-05-01,covid symptoms india,22
+India,Jammu and Kashmir,2024-05-01,covid symptoms india,23
+India,Jharkhand,2024-05-01,covid symptoms india,25
+India,Karnataka,2024-05-01,covid symptoms india,42
+India,Kerala,2024-05-01,covid symptoms india,43
+India,Ladakh,2024-05-01,covid symptoms india,13
+India,Lakshadweep,2024-05-01,covid symptoms india,10
+India,Madhya Pradesh,2024-05-01,covid symptoms india,28
+India,Maharashtra,2024-05-01,covid symptoms india,46
+India,Manipur,2024-05-01,covid symptoms india,20
+India,Meghalaya,2024-05-01,covid symptoms india,19
+India,Mizoram,2024-05-01,covid symptoms india,19
+India,Nagaland,2024-05-01,covid symptoms india,18
+India,Odisha,2024-05-01,covid symptoms india,26
+India,Puducherry,2024-05-01,covid symptoms india,29
+India,Punjab,2024-05-01,covid symptoms india,31
+India,Rajasthan,2024-05-01,covid symptoms india,32
+India,Sikkim,2024-05-01,covid symptoms india,16
+India,Tamil Nadu,2024-05-01,covid symptoms india,40
+India,Telangana,2024-05-01,covid symptoms india,35
+India,Tripura,2024-05-01,covid symptoms india,20
+India,Uttar Pradesh,2024-05-01,covid symptoms india,36
+India,Uttarakhand,2024-05-01,covid symptoms india,24
+India,West Bengal,2024-05-01,covid symptoms india,38
+India,Andaman and Nicobar Islands,2024-06-01,covid symptoms india,5
+India,Andhra Pradesh,2024-06-01,covid symptoms india,20
+India,Arunachal Pradesh,2024-06-01,covid symptoms india,5
+India,Assam,2024-06-01,covid symptoms india,12
+India,Bihar,2024-06-01,covid symptoms india,17
+India,Chandigarh,2024-06-01,covid symptoms india,20
+India,Chhattisgarh,2024-06-01,covid symptoms india,13
+India,Dadra and Nagar Haveli and Daman and Diu,2024-06-01,covid symptoms india,7
+India,Delhi,2024-06-01,covid symptoms india,37
+India,Goa,2024-06-01,covid symptoms india,17
+India,Gujarat,2024-06-01,covid symptoms india,21
+India,Haryana,2024-06-01,covid symptoms india,19
+India,Himachal Pradesh,2024-06-01,covid symptoms india,9
+India,Jammu and Kashmir,2024-06-01,covid symptoms india,10
+India,Jharkhand,2024-06-01,covid symptoms india,12
+India,Karnataka,2024-06-01,covid symptoms india,29
+India,Kerala,2024-06-01,covid symptoms india,30
+India,Ladakh,2024-06-01,covid symptoms india,5
+India,Lakshadweep,2024-06-01,covid symptoms india,5
+India,Madhya Pradesh,2024-06-01,covid symptoms india,15
+India,Maharashtra,2024-06-01,covid symptoms india,33
+India,Manipur,2024-06-01,covid symptoms india,7
+India,Meghalaya,2024-06-01,covid symptoms india,6
+India,Mizoram,2024-06-01,covid symptoms india,6
+India,Nagaland,2024-06-01,covid symptoms india,5
+India,Odisha,2024-06-01,covid symptoms india,13
+India,Puducherry,2024-06-01,covid symptoms india,16
+India,Punjab,2024-06-01,covid symptoms india,18
+India,Rajasthan,2024-06-01,covid symptoms india,19
+India,Sikkim,2024-06-01,covid symptoms india,5
+India,Tamil Nadu,2024-06-01,covid symptoms india,27
+India,Telangana,2024-06-01,covid symptoms india,22
+India,Tripura,2024-06-01,covid symptoms india,7
+India,Uttar Pradesh,2024-06-01,covid symptoms india,23
+India,Uttarakhand,2024-06-01,covid symptoms india,11
+India,West Bengal,2024-06-01,covid symptoms india,25
+India,Andaman and Nicobar Islands,2024-07-01,covid symptoms india,17
+India,Andhra Pradesh,2024-07-01,covid symptoms india,36
+India,Arunachal Pradesh,2024-07-01,covid symptoms india,19
+India,Assam,2024-07-01,covid symptoms india,28
+India,Bihar,2024-07-01,covid symptoms india,33
+India,Chandigarh,2024-07-01,covid symptoms india,36
+India,Chhattisgarh,2024-07-01,covid symptoms india,29
+India,Dadra and Nagar Haveli and Daman and Diu,2024-07-01,covid symptoms india,23
+India,Delhi,2024-07-01,covid symptoms india,53
+India,Goa,2024-07-01,covid symptoms india,33
+India,Gujarat,2024-07-01,covid symptoms india,37
+India,Haryana,2024-07-01,covid symptoms india,35
+India,Himachal Pradesh,2024-07-01,covid symptoms india,25
+India,Jammu and Kashmir,2024-07-01,covid symptoms india,26
+India,Jharkhand,2024-07-01,covid symptoms india,28
+India,Karnataka,2024-07-01,covid symptoms india,45
+India,Kerala,2024-07-01,covid symptoms india,46
+India,Ladakh,2024-07-01,covid symptoms india,16
+India,Lakshadweep,2024-07-01,covid symptoms india,13
+India,Madhya Pradesh,2024-07-01,covid symptoms india,31
+India,Maharashtra,2024-07-01,covid symptoms india,49
+India,Manipur,2024-07-01,covid symptoms india,23
+India,Meghalaya,2024-07-01,covid symptoms india,22
+India,Mizoram,2024-07-01,covid symptoms india,22
+India,Nagaland,2024-07-01,covid symptoms india,21
+India,Odisha,2024-07-01,covid symptoms india,29
+India,Puducherry,2024-07-01,covid symptoms india,32
+India,Punjab,2024-07-01,covid symptoms india,34
+India,Rajasthan,2024-07-01,covid symptoms india,35
+India,Sikkim,2024-07-01,covid symptoms india,19
+India,Tamil Nadu,2024-07-01,covid symptoms india,43
+India,Telangana,2024-07-01,covid symptoms india,38
+India,Tripura,2024-07-01,covid symptoms india,23
+India,Uttar Pradesh,2024-07-01,covid symptoms india,39
+India,Uttarakhand,2024-07-01,covid symptoms india,27
+India,West Bengal,2024-07-01,covid symptoms india,41
+India,Andaman and Nicobar Islands,2024-08-01,covid symptoms india,5
+India,Andhra Pradesh,2024-08-01,covid symptoms india,20
+India,Arunachal Pradesh,2024-08-01,covid symptoms india,5
+India,Assam,2024-08-01,covid symptoms india,12
+India,Bihar,2024-08-01,covid symptoms india,17
+India,Chandigarh,2024-08-01,covid symptoms india,20
+India,Chhattisgarh,2024-08-01,covid symptoms india,13
+India,Dadra and Nagar Haveli and Daman and Diu,2024-08-01,covid symptoms india,7
+India,Delhi,2024-08-01,covid symptoms india,37
+India,Goa,2024-08-01,covid symptoms india,17
+India,Gujarat,2024-08-01,covid symptoms india,21
+India,Haryana,2024-08-01,covid symptoms india,19
+India,Himachal Pradesh,2024-08-01,covid symptoms india,9
+India,Jammu and Kashmir,2024-08-01,covid symptoms india,10
+India,Jharkhand,2024-08-01,covid symptoms india,12
+India,Karnataka,2024-08-01,covid symptoms india,29
+India,Kerala,2024-08-01,covid symptoms india,30
+India,Ladakh,2024-08-01,covid symptoms india,5
+India,Lakshadweep,2024-08-01,covid symptoms india,5
+India,Madhya Pradesh,2024-08-01,covid symptoms india,15
+India,Maharashtra,2024-08-01,covid symptoms india,33
+India,Manipur,2024-08-01,covid symptoms india,7
+India,Meghalaya,2024-08-01,covid symptoms india,6
+India,Mizoram,2024-08-01,covid symptoms india,6
+India,Nagaland,2024-08-01,covid symptoms india,5
+India,Odisha,2024-08-01,covid symptoms india,13
+India,Puducherry,2024-08-01,covid symptoms india,16
+India,Punjab,2024-08-01,covid symptoms india,18
+India,Rajasthan,2024-08-01,covid symptoms india,19
+India,Sikkim,2024-08-01,covid symptoms india,5
+India,Tamil Nadu,2024-08-01,covid symptoms india,27
+India,Telangana,2024-08-01,covid symptoms india,22
+India,Tripura,2024-08-01,covid symptoms india,7
+India,Uttar Pradesh,2024-08-01,covid symptoms india,23
+India,Uttarakhand,2024-08-01,covid symptoms india,11
+India,West Bengal,2024-08-01,covid symptoms india,25
+India,Andaman and Nicobar Islands,2024-08-03,covid symptoms india,5
+India,Andhra Pradesh,2024-08-03,covid symptoms india,18
+India,Arunachal Pradesh,2024-08-03,covid symptoms india,5
+India,Assam,2024-08-03,covid symptoms india,10
+India,Bihar,2024-08-03,covid symptoms india,15
+India,Chandigarh,2024-08-03,covid symptoms india,18
+India,Chhattisgarh,2024-08-03,covid symptoms india,11
+India,Dadra and Nagar Haveli and Daman and Diu,2024-08-03,covid symptoms india,5
+India,Delhi,2024-08-03,covid symptoms india,35
+India,Goa,2024-08-03,covid symptoms india,15
+India,Gujarat,2024-08-03,covid symptoms india,19
+India,Haryana,2024-08-03,covid symptoms india,17
+India,Himachal Pradesh,2024-08-03,covid symptoms india,7
+India,Jammu and Kashmir,2024-08-03,covid symptoms india,8
+India,Jharkhand,2024-08-03,covid symptoms india,10
+India,Karnataka,2024-08-03,covid symptoms india,27
+India,Kerala,2024-08-03,covid symptoms india,28
+India,Ladakh,2024-08-03,covid symptoms india,5
+India,Lakshadweep,2024-08-03,covid symptoms india,5
+India,Madhya Pradesh,2024-08-03,covid symptoms india,13
+India,Maharashtra,2024-08-03,covid symptoms india,31
+India,Manipur,2024-08-03,covid symptoms india,5
+India,Meghalaya,2024-08-03,covid symptoms india,5
+India,Mizoram,2024-08-03,covid symptoms india,5
+India,Nagaland,2024-08-03,covid symptoms india,5
+India,Odisha,2024-08-03,covid symptoms india,11
+India,Puducherry,2024-08-03,covid symptoms india,14
+India,Punjab,2024-08-03,covid symptoms india,16
+India,Rajasthan,2024-08-03,covid symptoms india,17
+India,Sikkim,2024-08-03,covid symptoms india,5
+India,Tamil Nadu,2024-08-03,covid symptoms india,25
+India,Telangana,2024-08-03,covid symptoms india,20
+India,Tripura,2024-08-03,covid symptoms india,5
+India,Uttar Pradesh,2024-08-03,covid symptoms india,21
+India,Uttarakhand,2024-08-03,covid symptoms india,9
+India,West Bengal,2024-08-03,covid symptoms india,23
+India,Andaman and Nicobar Islands,2024-09-23,covid symptoms india,5
+India,Andhra Pradesh,2024-09-23,covid symptoms india,21
+India,Arunachal Pradesh,2024-09-23,covid symptoms india,5
+India,Assam,2024-09-23,covid symptoms india,13
+India,Bihar,2024-09-23,covid symptoms india,18
+India,Chandigarh,2024-09-23,covid symptoms india,21
+India,Chhattisgarh,2024-09-23,covid symptoms india,14
+India,Dadra and Nagar Haveli and Daman and Diu,2024-09-23,covid symptoms india,8
+India,Delhi,2024-09-23,covid symptoms india,38
+India,Goa,2024-09-23,covid symptoms india,18
+India,Gujarat,2024-09-23,covid symptoms india,22
+India,Haryana,2024-09-23,covid symptoms india,20
+India,Himachal Pradesh,2024-09-23,covid symptoms india,10
+India,Jammu and Kashmir,2024-09-23,covid symptoms india,11
+India,Jharkhand,2024-09-23,covid symptoms india,13
+India,Karnataka,2024-09-23,covid symptoms india,30
+India,Kerala,2024-09-23,covid symptoms india,31
+India,Ladakh,2024-09-23,covid symptoms india,5
+India,Lakshadweep,2024-09-23,covid symptoms india,5
+India,Madhya Pradesh,2024-09-23,covid symptoms india,16
+India,Maharashtra,2024-09-23,covid symptoms india,34
+India,Manipur,2024-09-23,covid symptoms india,8
+India,Meghalaya,2024-09-23,covid symptoms india,7
+India,Mizoram,2024-09-23,covid symptoms india,7
+India,Nagaland,2024-09-23,covid symptoms india,6
+India,Odisha,2024-09-23,covid symptoms india,14
+India,Puducherry,2024-09-23,covid symptoms india,17
+India,Punjab,2024-09-23,covid symptoms india,19
+India,Rajasthan,2024-09-23,covid symptoms india,20
+India,Sikkim,2024-09-23,covid symptoms india,5
+India,Tamil Nadu,2024-09-23,covid symptoms india,28
+India,Telangana,2024-09-23,covid symptoms india,23
+India,Tripura,2024-09-23,covid symptoms india,8
+India,Uttar Pradesh,2024-09-23,covid symptoms india,24
+India,Uttarakhand,2024-09-23,covid symptoms india,12
+India,West Bengal,2024-09-23,covid symptoms india,26
+India,Andaman and Nicobar Islands,2025-05-22,covid symptoms india,29
+India,Andhra Pradesh,2025-05-22,covid symptoms india,48
+India,Arunachal Pradesh,2025-05-22,covid symptoms india,31
+India,Assam,2025-05-22,covid symptoms india,40
+India,Bihar,2025-05-22,covid symptoms india,45
+India,Chandigarh,2025-05-22,covid symptoms india,48
+India,Chhattisgarh,2025-05-22,covid symptoms india,41
+India,Dadra and Nagar Haveli and Daman and Diu,2025-05-22,covid symptoms india,35
+India,Delhi,2025-05-22,covid symptoms india,65
+India,Goa,2025-05-22,covid symptoms india,45
+India,Gujarat,2025-05-22,covid symptoms india,49
+India,Haryana,2025-05-22,covid symptoms india,47
+India,Himachal Pradesh,2025-05-22,covid symptoms india,37
+India,Jammu and Kashmir,2025-05-22,covid symptoms india,38
+India,Jharkhand,2025-05-22,covid symptoms india,40
+India,Karnataka,2025-05-22,covid symptoms india,57
+India,Kerala,2025-05-22,covid symptoms india,58
+India,Ladakh,2025-05-22,covid symptoms india,28
+India,Lakshadweep,2025-05-22,covid symptoms india,25
+India,Madhya Pradesh,2025-05-22,covid symptoms india,43
+India,Maharashtra,2025-05-22,covid symptoms india,61
+India,Manipur,2025-05-22,covid symptoms india,35
+India,Meghalaya,2025-05-22,covid symptoms india,34
+India,Mizoram,2025-05-22,covid symptoms india,34
+India,Nagaland,2025-05-22,covid symptoms india,33
+India,Odisha,2025-05-22,covid symptoms india,41
+India,Puducherry,2025-05-22,covid symptoms india,44
+India,Punjab,2025-05-22,covid symptoms india,46
+India,Rajasthan,2025-05-22,covid symptoms india,47
+India,Sikkim,2025-05-22,covid symptoms india,31
+India,Tamil Nadu,2025-05-22,covid symptoms india,55
+India,Telangana,2025-05-22,covid symptoms india,50
+India,Tripura,2025-05-22,covid symptoms india,35
+India,Uttar Pradesh,2025-05-22,covid symptoms india,51
+India,Uttarakhand,2025-05-22,covid symptoms india,39
+India,West Bengal,2025-05-22,covid symptoms india,53
+India,Andaman and Nicobar Islands,2025-05-26,covid symptoms india,7
+India,Andhra Pradesh,2025-05-26,covid symptoms india,26
+India,Arunachal Pradesh,2025-05-26,covid symptoms india,9
+India,Assam,2025-05-26,covid symptoms india,18
+India,Bihar,2025-05-26,covid symptoms india,23
+India,Chandigarh,2025-05-26,covid symptoms india,26
+India,Chhattisgarh,2025-05-26,covid symptoms india,19
+India,Dadra and Nagar Haveli and Daman and Diu,2025-05-26,covid symptoms india,13
+India,Delhi,2025-05-26,covid symptoms india,43
+India,Goa,2025-05-26,covid symptoms india,23
+India,Gujarat,2025-05-26,covid symptoms india,27
+India,Haryana,2025-05-26,covid symptoms india,25
+India,Himachal Pradesh,2025-05-26,covid symptoms india,15
+India,Jammu and Kashmir,2025-05-26,covid symptoms india,16
+India,Jharkhand,2025-05-26,covid symptoms india,18
+India,Karnataka,2025-05-26,covid symptoms india,35
+India,Kerala,2025-05-26,covid symptoms india,36
+India,Ladakh,2025-05-26,covid symptoms india,6
+India,Lakshadweep,2025-05-26,covid symptoms india,5
+India,Madhya Pradesh,2025-05-26,covid symptoms india,21
+India,Maharashtra,2025-05-26,covid symptoms india,39
+India,Manipur,2025-05-26,covid symptoms india,13
+India,Meghalaya,2025-05-26,covid symptoms india,12
+India,Mizoram,2025-05-26,covid symptoms india,12
+India,Nagaland,2025-05-26,covid symptoms india,11
+India,Odisha,2025-05-26,covid symptoms india,19
+India,Puducherry,2025-05-26,covid symptoms india,22
+India,Punjab,2025-05-26,covid symptoms india,24
+India,Rajasthan,2025-05-26,covid symptoms india,25
+India,Sikkim,2025-05-26,covid symptoms india,9
+India,Tamil Nadu,2025-05-26,covid symptoms india,33
+India,Telangana,2025-05-26,covid symptoms india,28
+India,Tripura,2025-05-26,covid symptoms india,13
+India,Uttar Pradesh,2025-05-26,covid symptoms india,29
+India,Uttarakhand,2025-05-26,covid symptoms india,17
+India,West Bengal,2025-05-26,covid symptoms india,31
+India,Andaman and Nicobar Islands,2025-06-02,covid symptoms india,5
+India,Andhra Pradesh,2025-06-02,covid symptoms india,21
+India,Arunachal Pradesh,2025-06-02,covid symptoms india,5
+India,Assam,2025-06-02,covid symptoms india,13
+India,Bihar,2025-06-02,covid symptoms india,18
+India,Chandigarh,2025-06-02,covid symptoms india,21
+India,Chhattisgarh,2025-06-02,covid symptoms india,14
+India,Dadra and Nagar Haveli and Daman and Diu,2025-06-02,covid symptoms india,8
+India,Delhi,2025-06-02,covid symptoms india,38
+India,Goa,2025-06-02,covid symptoms india,18
+India,Gujarat,2025-06-02,covid symptoms india,22
+India,Haryana,2025-06-02,covid symptoms india,20
+India,Himachal Pradesh,2025-06-02,covid symptoms india,10
+India,Jammu and Kashmir,2025-06-02,covid symptoms india,11
+India,Jharkhand,2025-06-02,covid symptoms india,13
+India,Karnataka,2025-06-02,covid symptoms india,30
+India,Kerala,2025-06-02,covid symptoms india,31
+India,Ladakh,2025-06-02,covid symptoms india,5
+India,Lakshadweep,2025-06-02,covid symptoms india,5
+India,Madhya Pradesh,2025-06-02,covid symptoms india,16
+India,Maharashtra,2025-06-02,covid symptoms india,34
+India,Manipur,2025-06-02,covid symptoms india,8
+India,Meghalaya,2025-06-02,covid symptoms india,7
+India,Mizoram,2025-06-02,covid symptoms india,7
+India,Nagaland,2025-06-02,covid symptoms india,6
+India,Odisha,2025-06-02,covid symptoms india,14
+India,Puducherry,2025-06-02,covid symptoms india,17
+India,Punjab,2025-06-02,covid symptoms india,19
+India,Rajasthan,2025-06-02,covid symptoms india,20
+India,Sikkim,2025-06-02,covid symptoms india,5
+India,Tamil Nadu,2025-06-02,covid symptoms india,28
+India,Telangana,2025-06-02,covid symptoms india,23
+India,Tripura,2025-06-02,covid symptoms india,8
+India,Uttar Pradesh,2025-06-02,covid symptoms india,24
+India,Uttarakhand,2025-06-02,covid symptoms india,12
+India,West Bengal,2025-06-02,covid symptoms india,26
